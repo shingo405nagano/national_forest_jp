@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "national_forest_jp"
-version = "0.2.1"
+version = "0.2.2"
 description = "国有林データをG空間センターから取得し、加工するためのレポジトリ"
 readme = "README.md"
 license = { file = "LICENSE" }
